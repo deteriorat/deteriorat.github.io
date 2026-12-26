@@ -1,0 +1,2 @@
+# Imported code blocks keep the original line endings and trailing spaces.
+content/posts/2023/**/index.md text eol=lf whitespace=-blank-at-eol

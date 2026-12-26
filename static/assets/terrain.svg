@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 940" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <path vector-effect="non-scaling-stroke" id="ridge" d="M-17-113C29-120 43-94 69-77C102-55 125-51 133-22C143 11 118 25 104 53C88 83 79 104 43 110C15 114-3 91-29 86C-66 79-87 98-109 70C-128 47-107 23-118-7C-129-36-120-67-93-79C-68-92-46-109-17-113Z"/>
+    <path vector-effect="non-scaling-stroke" id="basin" d="M1-98C32-95 44-73 70-67C94-62 125-72 134-46C147-13 111 8 96 32C82 54 91 84 64 102C37 119 18 91-10 86C-41 81-67 103-92 86C-120 67-106 33-126 11C-144-9-170-26-155-48C-141-69-104-63-78-74C-49-86-31-102 1-98Z"/>
+    <path vector-effect="non-scaling-stroke" id="cross" d="M-5 0H5M0-5V5"/>
+  </defs>
+  <g fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round">
+    <g transform="translate(1190 150) rotate(-32)">
+      <use href="#ridge" transform="scale(4.96)"/><use href="#ridge" transform="scale(4.6)"/><use href="#ridge" transform="scale(4.24)"/><use href="#ridge" transform="scale(3.88)"/><use href="#ridge" transform="scale(3.52)"/><use href="#ridge" transform="scale(3.16)"/><use href="#ridge" transform="scale(2.8)"/><use href="#ridge" transform="scale(2.44)"/><use href="#ridge" transform="scale(2.08)"/><use href="#ridge" transform="scale(1.72)"/><use href="#ridge" transform="scale(1.36)"/><use href="#ridge"/>
+    </g>
+    <g transform="translate(266 811) rotate(22)">
+      <use href="#basin" transform="scale(3.2)"/><use href="#basin" transform="scale(2.88)"/><use href="#basin" transform="scale(2.56)"/><use href="#basin" transform="scale(2.24)"/><use href="#basin" transform="scale(1.92)"/><use href="#basin" transform="scale(1.6)"/><use href="#basin" transform="scale(1.28)"/><use href="#basin"/>
+    </g>
+  </g>
+</svg>

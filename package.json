@@ -1,0 +1,23 @@
+{
+  "name": "deteriorat-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "npm run build && npm run verify",
+    "start": "node scripts/serve.mjs",
+    "verify:migration": "node scripts/verify-migration.mjs",
+    "post": "node scripts/post.mjs"
+  },
+  "dependencies": {
+    "highlight.js": "11.13.0",
+    "markdown-it": "15.2.1",
+    "parse5": "8.1.1",
+    "qrcode": "1.5.4"
+  }
+}

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 440" fill="none" stroke="#13171e" stroke-linejoin="round" stroke-width="2">
+  <title>旧电脑、机械键盘和篮球</title>
+  <defs>
+    <pattern id="h" patternUnits="userSpaceOnUse" width="6" height="6">
+      <path d="M-1 1l2-2M0 6l6-6M5 7l2-2" stroke="#6c7788" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="scan" patternUnits="userSpaceOnUse" width="4" height="5">
+      <path d="M0 0h5" stroke="#8a9aae" stroke-width="1"/>
+    </pattern>
+    <path id="slot" d="M0 0v33" stroke-width="3.5"/>
+    <path id="key" d="M0 0h14v12H0z" fill="#f8fbff"/>
+    <g id="row">
+      <use href="#key"/><use href="#key" x="17"/><use href="#key" x="34"/><use href="#key" x="51"/>
+      <use href="#key" x="68"/><use href="#key" x="85"/><use href="#key" x="102"/>
+      <use href="#key" x="119"/><use href="#key" x="136"/><use href="#key" x="153"/>
+    </g>
+  </defs>
+  <g stroke="#8b97a8" stroke-width="1.2" stroke-dasharray="5 6">
+    <path d="M12 225 314 51M116 416l410-237M288 34l252 146M13 291l211 122"/>
+  </g>
+  <path d="M13 301 284 144l253 145-115 65H369l-124 72Z" fill="url(#h)" stroke="none" opacity=".8"/>
+  <path d="M357 311c14 35 8 57-46 61M126 171C18 180 26 225 110 240" stroke-width="6"/>
+  <path d="M126 171C18 180 26 225 110 240" stroke="#aeb7c3" stroke-width="1.8"/>
+  <!-- Monitor base -->
+  <path d="M130 235 298 332l144-83v24l-144 84-168-98z" fill="#303744"/>
+  <path d="M121 214 316 327l136-79v23l-136 79-195-113z" fill="#d8dfe8"/>
+  <path d="M316 327l136-79v23l-136 79z" fill="#9da8b7"/>
+  <path d="M121 214 316 327l136-79v-8l-331-61z" fill="#343b44"/>
+  <!-- Casing -->
+  <path d="M116 84 248 8l211 122v112l-146 84L114 211Z" fill="#fdfefe"/>
+  <path d="M116 84 248 8l211 122-133 76z" fill="#f7f9fc"/>
+  <path d="m158 61 77-44 190 110-77 44z" fill="#e4eaf0" stroke="#b8c2d0" stroke-width="1.5"/>
+  <path d="M319 200l140-81v123l-35 36-105 61Z" fill="#9faab9"/>
+  <path d="M326 204l39-23v132l-39 22z" fill="#c2cbd8"/>
+  <path d="M115 84 248 8l211 111-139 81Z" fill="#f2f5f9"/>
+  <path d="M158 60 195 39l203 113-36 22Z" fill="#e6ff00"/>
+  <path d="M362 174l36-22v132l-36 21Z" fill="#d6ed00"/>
+  <path d="M115 84l39-23 205 115-40 24Z" fill="white"/>
+  <g transform="matrix(1 -.57 0 1 408 160)">
+    <use href="#slot"/><use href="#slot" x="7"/><use href="#slot" x="14"/>
+    <use href="#slot" x="21"/><use href="#slot" x="28"/><use href="#slot" x="35"/>
+    <path d="M-32 96l15-15m-15 5 15-15m-15 5 15-15" stroke-width="3"/>
+    <path d="M-71 6h17v113h-17Z" fill="#abb6c4" stroke-width="1.5"/>
+    <circle cx="-62" cy="17" r="2"/><circle cx="-62" cy="108" r="2"/>
+  </g>
+  <!-- Display -->
+  <g transform="matrix(.88 .5 0 1 112 81)">
+    <rect x="0" y="0" width="241" height="141" rx="8" fill="#fcfdff" stroke-width="3"/>
+    <rect x="11" y="10" width="218" height="111" rx="10" fill="#adb8c7"/>
+    <path d="M17 115l12-10h183l11 9q-1 4-8 4H25Z" fill="#e2e8ef" stroke-width="1"/>
+    <rect x="22" y="16" width="198" height="96" rx="13" fill="#1a2029"/>
+    <rect x="23" y="18" width="196" height="92" rx="13" fill="url(#scan)" opacity=".46"/>
+    <path d="m46 38 22 15-22 15m29 3h28" stroke="#e6ff00" stroke-width="8"/>
+    <path d="M44 87h75m-75 9h45m5 0h71" stroke="#b0bcc8" stroke-width="3"/>
+    <path d="M152 25h42L144 98h-43Z" stroke="none" fill="#fff" opacity=".065"/>
+    <path d="M13 131h34" stroke-width="5"/>
+    <path d="M175 130h24" stroke-width="3"/>
+    <circle cx="216" cy="130" r="5" fill="#e6ff00"/>
+    <path d="M20 149h122v6H20z" fill="#161b24"/>
+    <path d="M157 151h15m24-2h34m-34 5h34" stroke-width="2.5"/>
+  </g>
+  <!-- Keys -->
+  <path d="M31 282 110 236l220 127v13l-78 46L31 295Z" fill="#98a4b5"/>
+  <path d="M31 282 252 409v13L31 295Z" fill="#f9fafb"/>
+  <g transform="matrix(.887 .512 -.887 .512 110 236)">
+    <rect width="248" height="89" fill="#dfe5ed" stroke-width="2.6"/>
+    <rect x="8" y="9" width="231" height="72" fill="#515b6b"/>
+    <g stroke-width="1.5">
+      <use href="#row" x="32" y="9"/><use href="#row" x="36" y="24"/>
+      <use href="#row" x="40" y="39"/><use href="#row" x="44" y="54"/>
+      <path d="M8 9h21v12H8zM8 24h25v12H8zM8 39h29v12H8zM8 54h33v12H8zM8 69h28v10H8zM39 69h17v10H39zM185 69h23v10h-23zM211 69h26v10h-26zM202 9h35v12h-35zM214 54h23v12h-23z" fill="white"/>
+      <path d="M59 69h123v10H59zM206 24h31v27h-27V36h-4z" fill="#e6ff00"/>
+      <path d="M229 32v9h-10m3-3-3 3 3 3" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- Basketball -->
+  <ellipse cx="446" cy="334" rx="71" ry="20" fill="url(#h)" stroke="none"/>
+  <g transform="translate(451 286) rotate(-18)" stroke-width="3">
+    <circle r="64" fill="#e6ff00"/>
+    <path d="M-63-6Q-40 71 32 38 57 25 59-24A64 64 0 1 1-63-6" fill="#bdcd03" stroke="none"/>
+    <path d="M-64 0Q-5-21 64 0M0-64C-22-28-25 21 0 64M-45-45Q-11-12-46 44M46-45Q-34-9 46 45"/>
+    <path d="M-32-28q4-13 14-18m24 0q8-6 18-4" stroke="#fff" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>
